@@ -18,7 +18,7 @@
 
 ```bash
 > penetration tester | cybersecurity enthusiast | aspiring developer
-> years in the field: 6
+> years in the field: 4+
 > mindset: break it first, so no one else can
 ```
 
@@ -84,8 +84,10 @@
 
 </div>
 
-### Blogs posts
+### `tail -f /var/log/blog.log`
 <!-- BLOG-POST-LIST:START -->
+- [⚠ How i found my first 318.39$ bugs!](https://cyberbh.medium.com/how-i-found-my-first-318-39-bugs-10ccd2379320)
+- [⚠ The Uncensored AI Workforce: Automating Your Boring Tasks 24/7](https://cyberbh.medium.com/the-uncensored-ai-workforce-automating-your-boring-tasks-24-7-b59e39b44f6e)
 <!-- BLOG-POST-LIST:END -->
 
 <div align="center">
