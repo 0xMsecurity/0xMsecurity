@@ -36,7 +36,7 @@
 ### `> cat /root/credentials.cert`
 
 <img src="https://img.shields.io/badge/DEF%20CON-CBAS-FF0000?style=for-the-badge&logo=hackaday&logoColor=white&labelColor=000000"/>
-<img src="https://img.shields.io/badge/eLearnSecurity-eJPTv2-FF0000?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=000000"/>
+<img src="https://img.shields.io/badge/INE-eJPTv2-FF0000?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=000000"/>
 
 </div>
 
@@ -87,11 +87,11 @@
 
 ### `> nmap -sS --threat-map`
 
-<img src="./assets/attack-radar.svg" alt="attack map radar" width="100%"/>
+<img src="https://raw.githubusercontent.com/0xMsecurity/0xMsecurity/main/assets/attack-radar.svg" alt="attack map radar" width="100%"/>
 
 ### `> cat /var/log/stats.log`
 
-<img src="./assets/neofetch-stats.svg" alt="neofetch style stats" width="100%"/>
+<img src="https://raw.githubusercontent.com/0xMsecurity/0xMsecurity/main/assets/neofetch-stats.svg" alt="neofetch style stats" width="100%"/>
 
 <br/>
 
