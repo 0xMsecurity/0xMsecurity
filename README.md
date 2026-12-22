@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:8B0000&height=120&section=header&text=0xMsecurity&fontSize=40&fontColor=FF0000&animation=fadeIn&fontAlignY=65" width="100%"/>
+<img src="https://raw.githubusercontent.com/0xMsecurity/0xMsecurity/main/assets/header-banner.svg" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=FF0000&center=true&vCenter=true&width=600&lines=%5B%2B%5D+Initializing+target...;%5B%2B%5D+Access+granted%3A+root%400xMsecurity;%5B%2B%5D+Payload%3A+curiosity.exe;%5B%2B%5D+Status%3A+breaking+things+to+fix+them" alt="Typing SVG" />
 
