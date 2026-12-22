@@ -115,6 +115,4 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B0000,100:000000&height=80&section=footer&animation=fadeIn"/>
 
-<sub>⚠ <b>SIMULATED ENVIRONMENT</b> — no systems were harmed in the making of this profile ⚠</sub>
-
 </div>
