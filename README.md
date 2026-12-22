@@ -33,6 +33,17 @@
 
 <div align="center">
 
+### `> cat /root/credentials.cert`
+
+<img src="https://img.shields.io/badge/DEF%20CON-CBAS-FF0000?style=for-the-badge&logo=hackaday&logoColor=white&labelColor=000000"/>
+<img src="https://img.shields.io/badge/eLearnSecurity-eJPTv2-FF0000?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=000000"/>
+
+</div>
+
+---
+
+<div align="center">
+
 ### `> connect --target=0xMsecurity`
 
 </div>
@@ -74,6 +85,10 @@
 
 <div align="center">
 
+### `> nmap -sS --threat-map`
+
+<img src="./assets/attack-radar.svg" alt="attack map radar" width="100%"/>
+
 ### `> cat /var/log/stats.log`
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=0xMsecurity&show_icons=true&theme=radical&text_color=FF0000&title_color=FF0000&icon_color=8B0000&bg_color=000000&border_color=8B0000&hide_border=false&locale=en&layout=compact" alt="0xMsecurity top languages"/>
@@ -81,6 +96,16 @@
 <img src="https://github-readme-stats.vercel.app/api?username=0xMsecurity&show_icons=true&theme=radical&text_color=FF0000&title_color=FF0000&icon_color=8B0000&bg_color=000000&border_color=8B0000&hide_border=false" alt="0xMsecurity stats"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=0xMsecurity&theme=radical&hide_border=false&background=000000&stroke=8B0000&ring=FF0000&fire=FF0000&currStreakLabel=FF0000" alt="0xMsecurity streak"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=0xMsecurity&theme=react-dark&bg_color=000000&color=FF0000&line=FF0000&point=FFFFFF&area=true&area_color=8B0000&hide_border=true&custom_title=%3E%20tail%20-f%20/var/log/activity.log" alt="0xMsecurity activity graph" width="100%"/>
+
+<br/>
+
+### `> ./snake.sh --run`
+
+<img src="https://raw.githubusercontent.com/0xMsecurity/0xMsecurity/output/github-contribution-grid-snake-dark.svg" alt="contribution snake animation" width="100%"/>
 
 </div>
 
