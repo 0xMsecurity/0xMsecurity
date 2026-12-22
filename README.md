@@ -1,31 +1,97 @@
-<h1 align="center">Hi 👋, I'm Mohammed</h1>
-<h3 align="center">I am a cybersecurity enthusiast and junior penetration tester with several years of experience, and an aspiring developer.</h3>
+<div align="center">
 
-- 🔭 I’m currently working on **Secure development projects and penetration testing labs**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:8B0000&height=120&section=header&text=0xMsecurity&fontSize=40&fontColor=FF0000&animation=fadeIn&fontAlignY=65" width="100%"/>
 
-- 🌱 I’m currently learning **cybersecurity alongside hands-on development through real-world programming projects, focusing on secure coding and practical problem-solving.**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=FF0000&center=true&vCenter=true&width=600&lines=%5B%2B%5D+Initializing+target...;%5B%2B%5D+Access+granted%3A+root%400xMsecurity;%5B%2B%5D+Payload%3A+curiosity.exe;%5B%2B%5D+Status%3A+breaking+things+to+fix+them" alt="Typing SVG" />
 
-- 👨‍💻 All of my projects are available at [https://github.com/0xMsecurity/](https://github.com/0xMsecurity/)
+</div>
 
-- 📝 I regularly write articles on [Web security, penetration testing, and learning through hands-on projects](Web security, penetration testing, and learning through hands-on projects)
+<p align="center">
+<img src="https://img.shields.io/badge/-root%40msecurity-000000?style=for-the-badge&logo=linux&logoColor=FF0000&labelColor=000000"/>
+<img src="https://img.shields.io/badge/STATUS-ACTIVE-8B0000?style=for-the-badge&labelColor=000000"/>
+<img src="https://img.shields.io/badge/ACCESS-GRANTED-FF0000?style=for-the-badge&labelColor=000000"/>
+</p>
 
-- 💬 Ask me about **Penetration testing, web security, Go / Python / Rust, and secure development practices**
+---
 
-- ⚡ Fun fact **I break things to understand how to secure them 😄**
+### `whoami`
+
+```bash
+> penetration tester | cybersecurity enthusiast | aspiring developer
+> years in the field: several
+> mindset: break it first, so no one else can
+```
+
+- 🎯 **Currently targeting:** secure development projects & penetration testing labs
+- 🧠 **Currently exploiting knowledge in:** cybersecurity alongside hands-on development — secure coding, real-world problem-solving
+- 📂 **Payloads deployed at:** [github.com/0xMsecurity](https://github.com/0xMsecurity/)
+- ✍️ **Intel reports:** Web security, penetration testing, and learning through hands-on projects
+- 💬 **Query me on:** Penetration testing, web security, Go / Python / Rust, secure development practices
+- ⚡ **Exploit of the day:** `I break things to understand how to secure them 😄`
+
+---
+
+<div align="center">
+
+### `> connect --target=0xMsecurity`
+
+</div>
+
+<p align="center">
+<a href="https://instagram.com/msecurity.bh" target="_blank"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=FF0000"/></a>
+<a href="https://medium.com/@cyberbh" target="_blank"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=FF0000"/></a>
+<a href="https://www.youtube.com/c/@cyberbh" target="_blank"><img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=FF0000"/></a>
+<a href="https://discord.gg/DrvMDxavTX" target="_blank"><img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=FF0000"/></a>
+</p>
+
+---
+
+<div align="center">
+
+### `> ls -la /arsenal`
+
+</div>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Go-000000?style=for-the-badge&logo=go&logoColor=FF0000"/>
+<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FF0000"/>
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=FF0000"/>
+<img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=FF0000"/>
+<img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FF0000"/>
+<br/>
+<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FF0000"/>
+<img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=FF0000"/>
+<img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=FF0000"/>
+<img src="https://img.shields.io/badge/GraphQL-000000?style=for-the-badge&logo=graphql&logoColor=FF0000"/>
+<img src="https://img.shields.io/badge/Postman-000000?style=for-the-badge&logo=postman&logoColor=FF0000"/>
+<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FF0000"/>
+<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=FF0000"/>
+<img src="https://img.shields.io/badge/Arduino-000000?style=for-the-badge&logo=arduino&logoColor=FF0000"/>
+<img src="https://img.shields.io/badge/Oracle-000000?style=for-the-badge&logo=oracle&logoColor=FF0000"/>
+</p>
+
+---
+
+<div align="center">
+
+### `> cat /var/log/stats.log`
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=0xMsecurity&show_icons=true&theme=radical&text_color=FF0000&title_color=FF0000&icon_color=8B0000&bg_color=000000&border_color=8B0000&hide_border=false&locale=en&layout=compact" alt="0xMsecurity top languages"/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=0xMsecurity&show_icons=true&theme=radical&text_color=FF0000&title_color=FF0000&icon_color=8B0000&bg_color=000000&border_color=8B0000&hide_border=false" alt="0xMsecurity stats"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=0xMsecurity&theme=radical&hide_border=false&background=000000&stroke=8B0000&ring=FF0000&fire=FF0000&currStreakLabel=FF0000" alt="0xMsecurity streak"/>
+
+</div>
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/msecurity.bh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="msecurity.bh" height="30" width="40" /></a>
-<a href="https://medium.com/@cyberbh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@cyberbh" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/@cyberbh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@cyberbh" height="30" width="40" /></a>
-<a href="https://discord.gg/DrvMDxavTX" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="DrvMDxavTX" height="30" width="40" /></a>
-</p>
+<div align="center">
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> </p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B0000,100:000000&height=80&section=footer&animation=fadeIn"/>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=0xMsecurity&show_icons=true&theme=dark&text_color=eeff00&locale=en&layout=compact" alt="0xMsecurity" /></p>
+<sub>⚠ <b>SIMULATED ENVIRONMENT</b> — no systems were harmed in the making of this profile ⚠</sub>
+
+</div>
