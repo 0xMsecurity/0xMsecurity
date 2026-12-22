@@ -95,13 +95,13 @@
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=0xMsecurity&theme=react-dark&bg_color=000000&color=FF0000&line=FF0000&point=FFFFFF&area=true&area_color=8B0000&hide_border=true&custom_title=%3E%20tail%20-f%20/var/log/activity.log" alt="0xMsecurity activity graph" width="100%"/>
+<img src="https://raw.githubusercontent.com/0xMsecurity/0xMsecurity/main/assets/activity-monitor.svg" alt="system activity monitor" width="100%"/>
 
 <br/>
 
-### `> ./snake.sh --run`
+### `> ./scan.sh --grid`
 
-<img src="https://raw.githubusercontent.com/0xMsecurity/0xMsecurity/output/github-contribution-grid-snake-dark.svg" alt="contribution snake animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/0xMsecurity/0xMsecurity/main/assets/intrusion-scan.svg" alt="intrusion scan grid animation" width="100%"/>
 
 </div>
 
