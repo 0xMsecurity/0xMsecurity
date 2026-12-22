@@ -91,11 +91,7 @@
 
 ### `> cat /var/log/stats.log`
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=0xMsecurity&show_icons=true&theme=radical&text_color=FF0000&title_color=FF0000&icon_color=8B0000&bg_color=000000&border_color=8B0000&hide_border=false&locale=en&layout=compact" alt="0xMsecurity top languages"/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=0xMsecurity&show_icons=true&theme=radical&text_color=FF0000&title_color=FF0000&icon_color=8B0000&bg_color=000000&border_color=8B0000&hide_border=false" alt="0xMsecurity stats"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=0xMsecurity&theme=radical&hide_border=false&background=000000&stroke=8B0000&ring=FF0000&fire=FF0000&currStreakLabel=FF0000" alt="0xMsecurity streak"/>
+<img src="./assets/neofetch-stats.svg" alt="neofetch style stats" width="100%"/>
 
 <br/>
 
