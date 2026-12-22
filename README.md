@@ -18,7 +18,7 @@
 
 ```bash
 > penetration tester | cybersecurity enthusiast | aspiring developer
-> years in the field: several
+> years in the field: 6
 > mindset: break it first, so no one else can
 ```
 
